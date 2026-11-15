@@ -10,11 +10,12 @@ public class Main {
 
     public static MinecraftServer server;
 
-    private static final Consumer<SimpleConfig> ON_SAVE = cfg -> {
-        if (server != null) PackSender.sendAll(server);
+    private static final Consumer<SimpleConfig> ON_CHANGE = cfg -> {
+        MinecraftServer currentServer = server;
+        if (currentServer != null) currentServer.execute(() -> PackSender.sendAll(currentServer));
     };
 
     public static void init() {
-        SimpleConfig.getInstance().onSave(ON_SAVE);
+        SimpleConfig.getInstance().onChange(ON_CHANGE);
     }
 }
