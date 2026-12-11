@@ -10,10 +10,7 @@ multiloader {
         )
 
         if (isFabric || isNeoForge) {
-            addOptionalDependency(
-                modrinthProject = "rrls",
-                configuration = "runtimeOnly"
-            )
+            addOptionalDependency("rrls")
         }
 
         if (isFabric) {
