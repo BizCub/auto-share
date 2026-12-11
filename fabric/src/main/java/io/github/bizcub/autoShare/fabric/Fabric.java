@@ -1,4 +1,4 @@
-package io.github.bizcub.autoShare.platform;
+package io.github.bizcub.autoShare.fabric;
 
 import io.github.bizcub.autoShare.Main;
 import io.github.bizcub.autoShare.config.ConfigHelperClient;

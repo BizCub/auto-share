@@ -1,4 +1,4 @@
-package io.github.bizcub.autoShare.platform;
+package io.github.bizcub.autoShare.forge;
 
 import io.github.bizcub.autoShare.config.ConfigHelperClient;
 import net.minecraftforge.client.ConfigScreenHandler;

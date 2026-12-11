@@ -1,4 +1,4 @@
-package io.github.bizcub.autoShare.platform;
+package io.github.bizcub.autoShare.neoforge;
 
 import io.github.bizcub.autoShare.Main;
 import net.neoforged.bus.api.SubscribeEvent;
